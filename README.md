@@ -42,5 +42,4 @@ I'm a cybersecurity practitioner based in Nigeria 🇳🇬, focused on **cyber t
 ### 📫 Get in touch
 I'm open to **entry-level and internship roles** in SOC, threat intelligence and cloud security, including remote and international opportunities.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](www.linkedin.com/in/ayomide-okorie-05240b427)
